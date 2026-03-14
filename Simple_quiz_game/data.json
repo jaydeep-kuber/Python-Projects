@@ -1,0 +1,184 @@
+{
+    "questions": [
+        {
+            "question": "You receive a completely new gadget or tool. What do you do first?",
+            "options": {
+                "a": "Read the manual and understand how it works",
+                "b": "Show it to friends and discuss it",
+                "c": "Start pressing buttons and exploring randomly",
+                "d": "Use it slowly and observe how it behaves"
+            }
+        },
+        {
+            "question": "You are planning a weekend activity. What sounds most appealing?",
+            "options": {
+                "a": "Work on a personal project or learn something new",
+                "b": "Meet friends and socialize",
+                "c": "Travel somewhere new without strict plans",
+                "d": "Stay home and relax quietly"
+            }
+        },
+        {
+            "question": "When solving a difficult problem, your first instinct is to:",
+            "options": {
+                "a": "Break the problem into logical steps",
+                "b": "Ask others for ideas",
+                "c": "Try different solutions quickly",
+                "d": "Think quietly before acting"
+            }
+        },
+        {
+            "question": "During a group discussion you usually:",
+            "options": {
+                "a": "Focus on facts and logic",
+                "b": "Engage actively with everyone",
+                "c": "Suggest bold ideas",
+                "d": "Listen carefully before speaking"
+            }
+        },
+        {
+            "question": "If you encounter a new challenge at work or study, you:",
+            "options": {
+                "a": "Research deeply before starting",
+                "b": "Discuss it with others",
+                "c": "Jump in and learn while doing",
+                "d": "Spend time understanding the situation"
+            }
+        },
+        {
+            "question": "When you travel somewhere new you prefer to:",
+            "options": {
+                "a": "Plan the itinerary carefully",
+                "b": "Explore with friends",
+                "c": "Wander freely and discover things",
+                "d": "Observe the culture quietly"
+            }
+        },
+        {
+            "question": "When learning something new you prefer:",
+            "options": {
+                "a": "Detailed explanations and theory",
+                "b": "Learning with others",
+                "c": "Hands-on experimentation",
+                "d": "Thinking deeply about the concept"
+            }
+        },
+        {
+            "question": "Your reaction to sudden change is:",
+            "options": {
+                "a": "Analyze the situation logically",
+                "b": "Discuss with others to adapt",
+                "c": "Embrace it as an opportunity",
+                "d": "Observe and adjust slowly"
+            }
+        },
+        {
+            "question": "In your free time you usually:",
+            "options": {
+                "a": "Solve puzzles or technical challenges",
+                "b": "Chat or hang out with friends",
+                "c": "Try new hobbies or activities",
+                "d": "Read or think quietly"
+            }
+        },
+        {
+            "question": "When making an important decision you usually:",
+            "options": {
+                "a": "Evaluate data and logic",
+                "b": "Ask trusted people for advice",
+                "c": "Follow instinct and take action",
+                "d": "Think deeply before deciding"
+            }
+        },
+        {
+            "question": "You are given a complex puzzle to solve. What is your approach?",
+            "options": {
+                "a": "Break it into smaller logical steps and analyze each part",
+                "b": "Ask others for hints or discuss strategies",
+                "c": "Start experimenting with different solutions quickly",
+                "d": "Observe the puzzle quietly and think before acting"
+            }
+        },
+        {
+            "question": "You enter a room full of strangers at an event. What do you usually do?",
+            "options": {
+                "a": "Observe the environment and understand the situation first",
+                "b": "Start conversations and meet new people",
+                "c": "Look for something interesting or unusual happening",
+                "d": "Stay quiet and interact only when needed"
+            }
+        },
+        {
+            "question": "When learning a new technology or skill, you prefer to:",
+            "options": {
+                "a": "Study documentation and understand the theory",
+                "b": "Join a group or community discussion",
+                "c": "Start building something immediately",
+                "d": "Think deeply about the concept before applying it"
+            }
+        },
+        {
+            "question": "When faced with an unexpected opportunity, you:",
+            "options": {
+                "a": "Evaluate the pros and cons carefully",
+                "b": "Ask trusted people for advice",
+                "c": "Take the opportunity immediately",
+                "d": "Spend time reflecting before deciding"
+            }
+        },
+        {
+            "question": "If you were assigned a team project, your natural role would be:",
+            "options": {
+                "a": "Planning strategy and organizing tasks",
+                "b": "Coordinating communication between members",
+                "c": "Suggesting bold ideas and experimentation",
+                "d": "Observing and contributing thoughtful insights"
+            }
+        },
+        {
+            "question": "When exploring a new city, you usually:",
+            "options": {
+                "a": "Research landmarks and plan your route",
+                "b": "Walk with friends and enjoy conversations",
+                "c": "Wander freely and discover unexpected places",
+                "d": "Sit somewhere peaceful and observe surroundings"
+            }
+        },
+        {
+            "question": "When you face a stressful situation, you usually:",
+            "options": {
+                "a": "Analyze the problem logically",
+                "b": "Talk to someone about it",
+                "c": "Take action quickly to solve it",
+                "d": "Step back and think calmly"
+            }
+        },
+        {
+            "question": "When choosing a new hobby you prefer something that:",
+            "options": {
+                "a": "Challenges your intellect",
+                "b": "Involves interacting with people",
+                "c": "Feels exciting and new",
+                "d": "Helps you relax and think"
+            }
+        },
+        {
+            "question": "If you encounter an unfamiliar problem, your first instinct is to:",
+            "options": {
+                "a": "Research and analyze information",
+                "b": "Ask someone experienced",
+                "c": "Experiment with possible solutions",
+                "d": "Observe and understand the situation first"
+            }
+        },
+        {
+            "question": "When you imagine your ideal future, you picture:",
+            "options": {
+                "a": "Solving complex problems and creating innovations",
+                "b": "Building strong relationships and communities",
+                "c": "Exploring new places and experiences",
+                "d": "Living a thoughtful and balanced life"
+            }
+        }
+    ]
+}
