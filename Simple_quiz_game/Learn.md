@@ -35,25 +35,25 @@ This ensures balanced scoring.
 **Question:**
 *"You receive a completely new gadget or tool. What do you do first?"*
 
-**Options**
+Options
 
 1. Read the manual and understand how it works
 2. Show it to friends and discuss it
 3. Start pressing buttons and exploring randomly
 4. Use it slowly and observe how it behaves
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Indicates **systematic reasoning and structured problem solving**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Reflects **social reinforcement and collaborative learning behavior**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Shows **exploratory risk-taking and curiosity-driven learning**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **observational thinking and cautious exploration**.
 
 ---
@@ -63,25 +63,25 @@ This ensures balanced scoring.
 **Question:**
 *"You are planning a weekend activity. What sounds most appealing?"*
 
-**Options**
+Options
 
 1. Work on a personal project or learn something new
 2. Meet friends and socialize
 3. Travel somewhere new without strict plans
 4. Stay home and relax quietly
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Indicates **goal-oriented productivity and cognitive engagement**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Reflects **high extraversion and social bonding motivation**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Shows **high openness to experience and novelty seeking**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **introversion and internal cognitive processing**.
 
 ---
@@ -91,25 +91,25 @@ This ensures balanced scoring.
 **Question:**
 *"When solving a difficult problem, your first instinct is to:"*
 
-**Options**
+Options
 
 1. Break the problem into logical steps
 2. Ask others for ideas
 3. Try different solutions quickly
 4. Think quietly before acting
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Indicates **structured cognitive processing**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Suggests **collaborative problem solving**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Shows **experimentation and rapid trial behavior**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **deep internal analysis before decision making**.
 
 ---
@@ -119,25 +119,25 @@ This ensures balanced scoring.
 **Question:**
 *"During a group discussion you usually:"*
 
-**Options**
+Options
 
 1. Focus on facts and logic
 2. Engage actively with everyone
 3. Suggest bold ideas
 4. Listen carefully before speaking
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Emphasizes **evidence-based reasoning**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Reflects **high interpersonal engagement**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Indicates **creative and unconventional thinking**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Shows **thoughtful observation and evaluation**.
 
 ---
@@ -147,25 +147,25 @@ This ensures balanced scoring.
 **Question:**
 *"If you encounter a new challenge at work or study, you:"*
 
-**Options**
+Options
 
 1. Research deeply before starting
 2. Discuss it with others
 3. Jump in and learn while doing
 4. Spend time understanding the situation
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Demonstrates **information-driven decision making**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Indicates **collective intelligence and collaboration preference**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Reflects **action-oriented experimentation**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Shows **situational awareness and careful assessment**.
 
 ---
@@ -175,25 +175,25 @@ This ensures balanced scoring.
 **Question:**
 *"When you travel somewhere new you prefer to:"*
 
-**Options**
+Options
 
 1. Plan the itinerary carefully
 2. Explore with friends
 3. Wander freely and discover things
 4. Observe the culture quietly
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Shows **structured planning behavior**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Reflects **shared experiences and social bonding**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Indicates **high novelty-seeking and exploration**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **cultural observation and introspection**.
 
 ---
@@ -203,25 +203,25 @@ This ensures balanced scoring.
 **Question:**
 *"When learning something new you prefer:"*
 
-**Options**
+Options
 
 1. Detailed explanations and theory
 2. Learning with others
 3. Hands-on experimentation
 4. Thinking deeply about the concept
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Indicates **structured intellectual learning**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Reflects **peer-based learning preference**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Shows **experiential learning behavior**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **deep cognitive processing**.
 
 ---
@@ -231,25 +231,25 @@ This ensures balanced scoring.
 **Question:**
 *"Your reaction to sudden change is:"*
 
-**Options**
+Options
 
 1. Analyze the situation logically
 2. Discuss with others to adapt
 3. Embrace it as an opportunity
 4. Observe and adjust slowly
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Reflects **logical evaluation under uncertainty**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Indicates **collective adaptation strategies**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Shows **high tolerance for uncertainty**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **careful adjustment and observation**.
 
 ---
@@ -259,25 +259,25 @@ This ensures balanced scoring.
 **Question:**
 *"In your free time you usually:"*
 
-**Options**
+Options
 
 1. Solve puzzles or technical challenges
 2. Chat or hang out with friends
 3. Try new hobbies or activities
 4. Read or think quietly
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Demonstrates **cognitive stimulation preference**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Indicates **interpersonal engagement**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Reflects **curiosity and novelty seeking**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **introspective tendencies**.
 
 ---
@@ -287,25 +287,25 @@ This ensures balanced scoring.
 **Question:**
 *"When making an important decision you usually:"*
 
-**Options**
+Options
 
 1. Evaluate data and logic
 2. Ask trusted people for advice
 3. Follow instinct and take action
 4. Think deeply before deciding
 
-**Psychological Meaning**
+Psychological Meaning
 
-* **Option 1 → Analytical**
+* **Option 1  Analytical**
   Shows **rational decision-making style**.
 
-* **Option 2 → Social**
+* **Option 2  Social**
   Indicates **interpersonal influence in decision processes**.
 
-* **Option 3 → Adventurous**
+* **Option 3  Adventurous**
   Reflects **intuition-driven and risk-accepting behavior**.
 
-* **Option 4 → Reflective**
+* **Option 4  Reflective**
   Suggests **deliberate and introspective decision making**.
 
 ---
