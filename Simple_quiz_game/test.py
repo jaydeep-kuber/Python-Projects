@@ -75,6 +75,8 @@ class gameEngine():
                     self.startGame()
                 elif play == "3":
                     self.stopGame()
+        self.evaluate_algo()
+        self.stopGame()
 
     def core(self):
         """
@@ -124,21 +126,8 @@ class gameEngine():
                 elif play == "3":
                     self.stopGame()
             current_question += 1
-        self.displayResult()
+        self.evaluate_algo()
         self.stopGame()
-
-    def displayResult(self):
-        evaluations = [self.analytical, self.social, self.adventurous, self.thoughtful]
-        max_eval = max(evaluations)
-
-        if max_eval == self.analytical:
-            print("You are an Analytical")
-        elif max_eval == self.social:
-            print("You are a Social")
-        elif max_eval == self.adventurous:
-            print("You are an Adventurous")
-        elif max_eval == self.thoughtful:
-            print("You are a Thoughtful")
 
     def startGame(self):
         # self.welcomeUserScreen()
@@ -147,6 +136,29 @@ class gameEngine():
     def stopGame(self):
         quit()
     
+    def evaluate_algo(self):
+        eval_dict = {
+            "Analytical": self.analytical,
+            "Social": self.social,
+            "Adventurous": self.adventurous,
+            "Thoughtful": self.thoughtful
+        }
+
+        total_questions = len(self.data["questions"])
+
+        print("\n" + "=" * 55)
+        print("🧠 GAME EVALUATION")
+        print("=" * 55)
+
+        for personality, score in eval_dict.items():
+            percentage = (score / total_questions) * 100
+            print(f"{personality}: {percentage:.0f}%")
+
+        winner = max(eval_dict, key=eval_dict.get)
+
+        print(f"\nDominant Personality: {winner}")
+        print()    
+
 def main():
     game = gameEngine()
     game.startGame()

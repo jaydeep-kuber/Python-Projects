@@ -75,6 +75,8 @@ class gameEngine():
                     self.startGame()
                 elif play == "3":
                     self.stopGame()
+        self.evaluate_algo()
+        self.stopGame()
 
     def core(self):
         """
@@ -124,7 +126,7 @@ class gameEngine():
                 elif play == "3":
                     self.stopGame()
             current_question += 1
-        self.displayResult()
+        self.evaluate_algo()
         self.stopGame()
 
     def displayResult(self):
@@ -147,6 +149,20 @@ class gameEngine():
     def stopGame(self):
         quit()
     
+    def evaluate_algo(self):
+        questions = self.data["questions"]
+        base_score = len(questions)
+        evaluations = [self.analytical, self.social, self.adventurous, self.thoughtful]
+        final_eval = []
+        for score in evaluations:
+            percentage = (score / base_score) * 100
+            final_eval.append(percentage)
+        print("\n" + "=" * 55)
+        print("🧠  PSYCHO-PROFILE GAME EVALUATION")
+        print("=" * 55)
+        print(final_eval)
+        
+
 def main():
     game = gameEngine()
     game.startGame()
